@@ -1,0 +1,1 @@
+Página que explica a página checkout.
